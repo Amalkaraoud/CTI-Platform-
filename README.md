@@ -231,6 +231,8 @@ pip install -e onyx-core -e onyx-api
 cd onyx-api && uvicorn onyx_api.main:app --reload --port 8000
 ```
 
+GeoIP enrichment uses the MaxMind GeoLite2-City database, which is not committed (size and licence). Create a free [MaxMind account](https://www.maxmind.com/en/geolite2/signup), add `MAXMIND_ACCOUNT_ID` and `MAXMIND_LICENSE_KEY` to `.env`, then run `python scripts/download_geolite2.py`. Without it, the API still starts and uses fallback locations.
+
 `STANDALONE_MODE=true` lets the platform run without the full infrastructure. On Windows, `start_ONYX_demo.bat` starts the API, the dashboard and an NLP test.
 
 ### OSINT sources

@@ -83,3 +83,6 @@ onyx-dashboard/git_history.txt
 onyx-dashboard/patch_dashboard.py
 onyx-dashboard/update_sci.js
 infra/nginx/certs/
+
+# --- MaxMind GeoLite2 (download with scripts/download_geolite2.py) ---
+*.mmdb
