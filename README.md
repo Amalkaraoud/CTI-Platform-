@@ -8,7 +8,7 @@ Threat intelligence platform prototype for explainable indicator scoring, MITRE 
 
 **Implementation.** Python scoring engines feed a FastAPI service and a Next.js dashboard. The demo exposes the scoring logic in the Signal Lab.
 
-**Evidence and scope.** The repository includes CI configuration and tests for scoring, API helpers and connectors. The validation section records runs of different suites. Live integrations depend on their respective services and credentials.
+**Evidence and scope.** [GitHub Actions](https://github.com/Amalkaraoud/CTI-Platform-/actions/workflows/ci.yml) runs unit tests and builds the demos. The validation section records runs of different suites. Live integrations depend on their respective services and credentials.
 
 ---
 
@@ -24,7 +24,7 @@ Threat intelligence platform prototype for explainable indicator scoring, MITRE 
 
 </div>
 
-| Scoring engines | IoC types handled | Confidence components | Verified tests | Actors compared |
+| Scoring engines | IoC types handled | Confidence components | Selected test suite | Actors compared |
 |:---:|:---:|:---:|:---:|:---:|
 | **3** | **16** | **5** | **66 passing** | **12** (MITRE ATT&CK) |
 
