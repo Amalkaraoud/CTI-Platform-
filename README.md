@@ -1,3 +1,17 @@
+# ONYX CTI
+
+Threat intelligence platform prototype for explainable indicator scoring, MITRE ATT&CK context and STIX/TAXII exchange.
+
+## Portfolio overview
+
+**Problem.** Analysts need to see why an indicator deserves attention as it ages. ONYX uses decay, source corroboration and a confidence breakdown to prioritize indicators.
+
+**Implementation.** Python scoring engines feed a FastAPI service and a Next.js dashboard. The demo exposes the scoring logic in the Signal Lab.
+
+**Evidence and scope.** The repository includes CI configuration and tests for scoring, API helpers and connectors. The validation section records runs of different suites. Live integrations depend on their respective services and credentials.
+
+---
+
 <div align="center">
 
 <img src="docs/assets/banner.svg" alt="ONYX CTI: threat intelligence that knows when an indicator goes stale" width="100%">
