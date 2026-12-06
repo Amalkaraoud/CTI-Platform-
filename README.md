@@ -290,4 +290,4 @@ To validate the rest on a machine with network access: `pip install -r requireme
 
 ## License and author
 
-MIT, see [LICENSE](LICENSE). Project by Amal Karaoud ([@Amalkaraoud](https://github.com/Amalkaraoud)).
+All Rights Reserved — see [LICENSE](LICENSE). Prior written authorization is required for reuse of original work owned by Amal Karaoud. Third-party rights and previously granted licenses remain unaffected.
